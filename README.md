@@ -3,7 +3,7 @@ Code for the analyses and figures used in the manuscript on CD8 T-cell states in
 # Title of the project
 
 ## Overview
-This repository contains the scripts used for the analyses and figures in the manuscript: "..."
+This repository contains the scripts used for the analyses and figures in the manuscript: "Patient characterization based on evolution of CD8+ T cell endotypes in LUAD reveals novel clinical outcomes and therapy responses"
 
 ## Repository structure
 - environment/: session information and package versions
